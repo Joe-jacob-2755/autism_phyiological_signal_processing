@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtualenv
+.venv/
+.venv-*/
+venv/
+
+# Data (keep placeholders)
+data/runs/*
+data/imports/*
+!data/runs/.gitkeep
+!data/imports/.gitkeep
+
+# Env
+.env
+.env.local
+
+# Editor / OS
+.idea/
+*.swp
+.DS_Store

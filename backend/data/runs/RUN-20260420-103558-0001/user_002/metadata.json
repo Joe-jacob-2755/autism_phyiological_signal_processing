@@ -1,0 +1,23 @@
+{
+  "user_id": "user_002",
+  "session_id": "SES-user_002",
+  "source_type": "simulated",
+  "is_annotated": true,
+  "demographics": {
+    "user_id": "user_002",
+    "age": 13,
+    "gender": "Female",
+    "ethnicity": "White British",
+    "autism_severity": "Medium",
+    "verbal_status": "Verbal",
+    "comorbidity": true
+  },
+  "duration_s": 60,
+  "noise_profile": "typical",
+  "events": [],
+  "seed": 1990212658,
+  "combined_rate_hz": 64,
+  "run_id": "RUN-20260420-103558-0001",
+  "acquired_at": "2026-04-20T09:35:58.052240+00:00",
+  "acquisition_source": "simulated"
+}

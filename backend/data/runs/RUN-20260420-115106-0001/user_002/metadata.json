@@ -1,0 +1,38 @@
+{
+  "user_id": "user_002",
+  "session_id": "SES-user_002",
+  "source_type": "simulated",
+  "is_annotated": true,
+  "demographics": {
+    "user_id": "user_002",
+    "age": 13,
+    "gender": "Female",
+    "ethnicity": "White British",
+    "autism_severity": "Medium",
+    "verbal_status": "Verbal",
+    "comorbidity": true
+  },
+  "duration_s": 180,
+  "noise_profile": "typical",
+  "events": [
+    {
+      "event_id": "evt_001",
+      "start_s": 26.460894035175897,
+      "end_s": 74.8398365069636,
+      "label": "Tired",
+      "category": "need"
+    },
+    {
+      "event_id": "evt_002",
+      "start_s": 95.24334413290751,
+      "end_s": 153.98803797062908,
+      "label": "Fear",
+      "category": "affective"
+    }
+  ],
+  "seed": 1990212658,
+  "combined_rate_hz": 64,
+  "run_id": "RUN-20260420-115106-0001",
+  "acquired_at": "2026-04-20T10:51:06.527998+00:00",
+  "acquisition_source": "simulated"
+}

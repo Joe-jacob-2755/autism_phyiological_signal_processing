@@ -1,0 +1,45 @@
+{
+  "user_id": "user_003",
+  "session_id": "SES-user_003",
+  "source_type": "simulated",
+  "is_annotated": true,
+  "demographics": {
+    "user_id": "user_003",
+    "age": 12,
+    "gender": "Male",
+    "ethnicity": "White Other",
+    "autism_severity": "Medium",
+    "verbal_status": "Non-verbal",
+    "comorbidity": true
+  },
+  "duration_s": 240,
+  "noise_profile": "typical",
+  "events": [
+    {
+      "event_id": "evt_001",
+      "start_s": 18.484339076730645,
+      "end_s": 62.83485528279604,
+      "label": "SIB",
+      "category": "behavioural"
+    },
+    {
+      "event_id": "evt_002",
+      "start_s": 81.47033567910208,
+      "end_s": 131.4386848930868,
+      "label": "Toilet",
+      "category": "need"
+    },
+    {
+      "event_id": "evt_003",
+      "start_s": 152.7447745021094,
+      "end_s": 185.96621831196845,
+      "label": "Surprise",
+      "category": "affective"
+    }
+  ],
+  "seed": 487991438,
+  "combined_rate_hz": 64,
+  "run_id": "RUN-20260420-101952-0001",
+  "acquired_at": "2026-04-20T09:19:52.387542+00:00",
+  "acquisition_source": "simulated"
+}

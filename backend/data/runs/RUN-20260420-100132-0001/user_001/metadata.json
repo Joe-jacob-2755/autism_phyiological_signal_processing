@@ -1,0 +1,42 @@
+{
+  "user_id": "user_001",
+  "session_id": "SES-user_001",
+  "source_type": "simulated",
+  "is_annotated": true,
+  "demographics": {
+    "user_id": "user_001",
+    "age": 5,
+    "gender": "Male",
+    "ethnicity": "White British",
+    "autism_severity": "Severe",
+    "verbal_status": "Minimally verbal",
+    "comorbidity": true
+  },
+  "duration_s": 240,
+  "noise_profile": "typical",
+  "events": [
+    {
+      "event_id": "evt_001",
+      "start_s": 21.354346823338997,
+      "end_s": 74.93288185493898,
+      "label": "Disgust",
+      "category": "affective"
+    },
+    {
+      "event_id": "evt_002",
+      "start_s": 95.52582261294455,
+      "end_s": 146.22998465966072,
+      "label": "GAB",
+      "category": "behavioural"
+    },
+    {
+      "event_id": "evt_003",
+      "start_s": 166.90762727324778,
+      "end_s": 216.8832063674394,
+      "label": "Happy",
+      "category": "affective"
+    }
+  ],
+  "seed": 392022359,
+  "combined_rate_hz": 64
+}

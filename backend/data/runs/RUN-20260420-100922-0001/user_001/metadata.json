@@ -1,0 +1,49 @@
+{
+  "user_id": "user_001",
+  "session_id": "SES-user_001",
+  "source_type": "simulated",
+  "is_annotated": true,
+  "demographics": {
+    "user_id": "user_001",
+    "age": 5,
+    "gender": "Male",
+    "ethnicity": "White British",
+    "autism_severity": "Severe",
+    "verbal_status": "Minimally verbal",
+    "comorbidity": true
+  },
+  "duration_s": 300,
+  "noise_profile": "typical",
+  "events": [
+    {
+      "event_id": "evt_001",
+      "start_s": 27.591950636849994,
+      "end_s": 62.506459324864835,
+      "label": "Surprise",
+      "category": "affective"
+    },
+    {
+      "event_id": "evt_002",
+      "start_s": 91.49673659080536,
+      "end_s": 142.20089863752153,
+      "label": "Fear",
+      "category": "affective"
+    },
+    {
+      "event_id": "evt_003",
+      "start_s": 162.8785412511086,
+      "end_s": 196.5694441914412,
+      "label": "Tired",
+      "category": "need"
+    },
+    {
+      "event_id": "evt_004",
+      "start_s": 216.75923590672406,
+      "end_s": 257.7174332656019,
+      "label": "ATO",
+      "category": "behavioural"
+    }
+  ],
+  "seed": 392022359,
+  "combined_rate_hz": 64
+}

@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m flake8 run_M1.py)"
+    ]
+  }
+}

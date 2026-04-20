@@ -1,0 +1,20 @@
+{
+  "user_id": "user_001",
+  "session_id": "SES-user_001",
+  "source_type": "simulated",
+  "is_annotated": true,
+  "demographics": {
+    "user_id": "user_001",
+    "age": 15,
+    "gender": "Female",
+    "ethnicity": "White British",
+    "autism_severity": "Low",
+    "verbal_status": "Verbal",
+    "comorbidity": false
+  },
+  "duration_s": 30,
+  "noise_profile": "typical",
+  "events": [],
+  "seed": 1875941738,
+  "combined_rate_hz": 64
+}

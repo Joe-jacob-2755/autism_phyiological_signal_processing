@@ -1,0 +1,35 @@
+{
+  "user_id": "user_002",
+  "session_id": "SES-user_002",
+  "source_type": "simulated",
+  "is_annotated": true,
+  "demographics": {
+    "user_id": "user_002",
+    "age": 13,
+    "gender": "Female",
+    "ethnicity": "White British",
+    "autism_severity": "Medium",
+    "verbal_status": "Verbal",
+    "comorbidity": true
+  },
+  "duration_s": 300,
+  "noise_profile": "typical",
+  "events": [
+    {
+      "event_id": "evt_001",
+      "start_s": 25.64210342692039,
+      "end_s": 60.05145709610416,
+      "label": "Tired",
+      "category": "need"
+    },
+    {
+      "event_id": "evt_002",
+      "start_s": 78.41509912176512,
+      "end_s": 137.1597929594867,
+      "label": "ATO",
+      "category": "behavioural"
+    }
+  ],
+  "seed": 1990212658,
+  "combined_rate_hz": 64
+}

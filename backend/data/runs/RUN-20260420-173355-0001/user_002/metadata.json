@@ -1,0 +1,31 @@
+{
+  "user_id": "user_002",
+  "session_id": "SES-user_002",
+  "source_type": "simulated",
+  "is_annotated": true,
+  "demographics": {
+    "user_id": "user_002",
+    "age": 13,
+    "gender": "Female",
+    "ethnicity": "White British",
+    "autism_severity": "Low",
+    "verbal_status": "Minimally verbal",
+    "comorbidity": true
+  },
+  "duration_s": 120,
+  "noise_profile": "typical",
+  "events": [
+    {
+      "event_id": "evt_001",
+      "start_s": 29.978981334313126,
+      "end_s": 77.63782475207648,
+      "label": "Hunger",
+      "category": "need"
+    }
+  ],
+  "seed": 1074497555,
+  "combined_rate_hz": 64,
+  "run_id": "RUN-20260420-173355-0001",
+  "acquired_at": "2026-04-20T16:33:55.957965+00:00",
+  "acquisition_source": "simulated"
+}

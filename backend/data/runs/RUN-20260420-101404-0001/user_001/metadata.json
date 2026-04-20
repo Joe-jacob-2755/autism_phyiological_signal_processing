@@ -1,0 +1,42 @@
+{
+  "user_id": "user_001",
+  "session_id": "SES-user_001",
+  "source_type": "simulated",
+  "is_annotated": true,
+  "demographics": {
+    "user_id": "user_001",
+    "age": 5,
+    "gender": "Female",
+    "ethnicity": "Mixed/Other",
+    "autism_severity": "Severe",
+    "verbal_status": "Verbal",
+    "comorbidity": true
+  },
+  "duration_s": 240,
+  "noise_profile": "typical",
+  "events": [
+    {
+      "event_id": "evt_001",
+      "start_s": 16.54623099204842,
+      "end_s": 50.573562722981734,
+      "label": "Sad",
+      "category": "affective"
+    },
+    {
+      "event_id": "evt_002",
+      "start_s": 80.22144228541451,
+      "end_s": 106.08573190058601,
+      "label": "GAB",
+      "category": "behavioural"
+    },
+    {
+      "event_id": "evt_003",
+      "start_s": 123.3825011013717,
+      "end_s": 146.50332473610675,
+      "label": "Disgust",
+      "category": "affective"
+    }
+  ],
+  "seed": 275121930,
+  "combined_rate_hz": 64
+}
