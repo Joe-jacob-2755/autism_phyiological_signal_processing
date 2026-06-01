@@ -14,11 +14,21 @@ htmlcov/
 .venv-*/
 venv/
 
-# Data (keep placeholders)
+# Data (keep placeholders) — match at repo root and under backend/
 data/runs/*
 data/imports/*
+backend/data/runs/*
+backend/data/imports/*
 !data/runs/.gitkeep
 !data/imports/.gitkeep
+!backend/data/runs/.gitkeep
+!backend/data/imports/.gitkeep
+
+# Frontend build artifacts
+frontend/.next/
+
+# Claude Code local state
+.claude/scheduled_tasks.lock
 
 # Env
 .env

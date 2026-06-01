@@ -1,7 +1,9 @@
 {
   "permissions": {
     "allow": [
-      "Bash(python -m flake8 run_M1.py)"
+      "Bash(python -m flake8 run_M1.py)",
+      "Bash(python notebooks/_test_m4_split.py)",
+      "Bash(python)"
     ]
   }
 }
